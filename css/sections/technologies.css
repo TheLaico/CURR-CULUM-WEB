@@ -98,38 +98,6 @@
 }
 
 /* -------------------------------------------------------------
-   4. BARRA DE NIVEL — Skill bar dentro de tech-card
-      Opcional: muestra nivel de dominio visualmente
-------------------------------------------------------------- */
-.tech-card__bar-wrapper {
-  width: 100%;
-  height: 3px;
-  background-color: var(--color-border);
-  border-radius: var(--radius-full);
-  overflow: hidden;
-  position: relative;
-  z-index: var(--z-raised);
-}
-
-.tech-card__bar {
-  height: 100%;
-  border-radius: var(--radius-full);
-  background: linear-gradient(
-    90deg,
-    var(--color-accent),
-    var(--color-accent-2)
-  );
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.8s var(--easing-spring) 0.2s;
-}
-
-/* El JS agrega .is-visible cuando la card entra al viewport */
-.tech-card.is-visible .tech-card__bar {
-  transform: scaleX(var(--skill-level, 0.8));
-}
-
-/* -------------------------------------------------------------
    5. SECCIÓN "ACTUALMENTE APRENDIENDO"
 ------------------------------------------------------------- */
 .technologies__learning {

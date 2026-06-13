@@ -129,20 +129,6 @@ const _createTechCard = (tech, index) => {
       <span class="tech-card__name">${escapeHTML(tech.name)}</span>
 
       <span class="tech-card__level">${escapeHTML(tech.level)}</span>
-
-      <div
-        class="tech-card__bar-wrapper"
-        role="progressbar"
-        aria-valuenow="${Math.round(tech.skillLevel * 100)}"
-        aria-valuemin="0"
-        aria-valuemax="100"
-        aria-label="Nivel de ${escapeHTML(tech.name)}"
-      >
-        <div
-          class="tech-card__bar"
-          style="--skill-level: ${tech.skillLevel}"
-        ></div>
-      </div>
     </div>
   `);
 
@@ -178,7 +164,6 @@ const _initHoverEffects = () => {
     const card = e.target.closest('.tech-card');
     if (!card) return;
     _showTooltip(card);
-    _activateBar(card);
   }, true);
 
   on(grid, 'mouseleave', (e) => {
@@ -223,18 +208,6 @@ const _showTooltip = (card) => {
  */
 const _hideTooltip = (card) => {
   card.querySelector('.tech-tooltip')?.remove();
-};
-
-/* -------------------------------------------------------------
-   9. SKILL BAR — Activar barra de progreso al hover
-------------------------------------------------------------- */
-
-/**
- * Activa la animación de la skill bar.
- * @param {HTMLElement} card
- */
-const _activateBar = (card) => {
-  addClass(card, CLASS_VISIBLE);
 };
 
 /* -------------------------------------------------------------

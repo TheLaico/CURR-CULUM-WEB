@@ -95,6 +95,29 @@
 }
 
 /* -------------------------------------------------------------
+   4b. GITHUB LINK
+------------------------------------------------------------- */
+.hero__github {
+  display: flex;
+  align-items: center;
+}
+
+.hero__github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.hero__github-link:hover {
+  color: var(--color-accent);
+}
+
+/* -------------------------------------------------------------
    5. BOTONES CTA
 ------------------------------------------------------------- */
 .hero__buttons {
